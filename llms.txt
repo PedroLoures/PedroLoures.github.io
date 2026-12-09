@@ -72,27 +72,20 @@ Defend 100 fantasy towns across ten regions.
   - Get Bastionfall: Tower Defense on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.bastionfall
   - Explore on Cyber Hive: https://cyberhive.games/games/bastionfall.html
 
-### Slimy Merge (2026)
+### Dino Runner (2026)
 
-A 1,000-level slime-merging puzzle campaign · Cyber Hive · Android
+Choose your gates, grow a dinosaur herd and buy time against the meteor.
 
-- Page: https://pedroloures.com/projects/slimy-merge/
-- Role: Game Designer · Level Designer · Unity Developer
-- Engine / tools: Unity 6
+- Page: https://pedroloures.com/projects/dino-runner/
+- Role: Game developer
+- Engine / tools: Unity
 - Platform: Android
 - Team size: Solo developer
 - For: Cyber Hive
-- Tags: Puzzle, Android, Unity, 2026
-- Design:
-  - Designed a 1,000-level campaign with five-level difficulty waves that build toward a challenge, then offer a smaller recovery
-  - Used board size, walls, slime types and setup moves to vary puzzle difficulty while keeping the same swipe controls
-  - Adapted the presentation around rounded slimes, merge feedback, a green theme and star celebrations
-- Programming:
-  - Built puzzle-generation, solution-checking and duplicate-detection tools to support campaign selection
-  - Customized the UI, local progress and settings, and prepared Android builds and release materials
-  - Integrated optional progression analytics to help review difficulty while keeping privacy choices separate
+- Tags: Runner, Android, Unity, 2026
 - Links:
-  - Get Slimy Merge on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.slimymerge
+  - Get Dino Runner on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.dinorunner
+  - Explore on Cyber Hive: https://cyberhive.games/games/dino-runner.html
 
 ### Letterweave (2026)
 
@@ -124,20 +117,27 @@ Swim with Bobo, dodge river debris and collect pearls to restore his home.
   - Get Save The Boto on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.savetheboto
   - Explore on Cyber Hive: https://cyberhive.games/games/save-the-boto.html
 
-### Dino Runner (2026)
+### Slimy Merge (2026)
 
-Choose your gates, grow a dinosaur herd and buy time against the meteor.
+A 1,000-level slime-merging puzzle campaign · Cyber Hive · Android
 
-- Page: https://pedroloures.com/projects/dino-runner/
-- Role: Game developer
-- Engine / tools: Unity
+- Page: https://pedroloures.com/projects/slimy-merge/
+- Role: Game Designer · Level Designer · Unity Developer
+- Engine / tools: Unity 6
 - Platform: Android
 - Team size: Solo developer
 - For: Cyber Hive
-- Tags: Runner, Android, Unity, 2026
+- Tags: Puzzle, Android, Unity, 2026
+- Design:
+  - Designed a 1,000-level campaign with five-level difficulty waves that build toward a challenge, then offer a smaller recovery
+  - Used board size, walls, slime types and setup moves to vary puzzle difficulty while keeping the same swipe controls
+  - Adapted the presentation around rounded slimes, merge feedback, a green theme and star celebrations
+- Programming:
+  - Built puzzle-generation, solution-checking and duplicate-detection tools to support campaign selection
+  - Customized the UI, local progress and settings, and prepared Android builds and release materials
+  - Integrated optional progression analytics to help review difficulty while keeping privacy choices separate
 - Links:
-  - Get Dino Runner on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.dinorunner
-  - Explore on Cyber Hive: https://cyberhive.games/games/dino-runner.html
+  - Get Slimy Merge on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.slimymerge
 
 ### Anchored Memories (2026)
 
