@@ -347,7 +347,7 @@
     // Paragraphs that hold only images become a gallery grid, and each image becomes a
     // keyboard-reachable button that opens the lightbox.
     function tagGalleries(root) {
-        $$('p', root).forEach(function (p) {
+        $$('p, .game-shots', root).forEach(function (p) {
             var nodes = Array.prototype.filter.call(p.childNodes, function (n) {
                 return !(n.nodeType === 3 && !n.textContent.trim());
             });
@@ -671,9 +671,18 @@
             if (!current || e.altKey || e.ctrlKey || e.metaKey) { return; }
             if (!$('#lightbox').hidden) { return; }
             if (e.key === 'Escape') { e.preventDefault(); requestClose(); }
+            else if (e.target.closest('video, audio, input, textarea, select')) { return; }
             else if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
             else if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
-            else if (e.key === 'Tab' && !viewer.contains(document.activeElement)) { e.preventDefault(); focusPanel(); }
+            else if (e.key === 'Tab') {
+                var stops = $$('a[href], button:enabled, summary, video[controls], [tabindex="0"]', viewer)
+                    .filter(function (el) { return el.tabIndex >= 0 && el.getClientRects().length; });
+                var edge = e.shiftKey ? stops[0] : stops[stops.length - 1];
+                if (stops.length && (document.activeElement === edge || !viewer.contains(document.activeElement))) {
+                    e.preventDefault();
+                    (e.shiftKey ? stops[stops.length - 1] : stops[0]).focus();
+                }
+            }
         });
 
         // Swipe left/right (phones) to move between projects; ignored inside code blocks.
@@ -748,7 +757,7 @@
             if (lightbox.hidden) { return; }
             lightbox.hidden = true;
             lbImg.removeAttribute('src');
-            var back = lbSet[lbIndex] || lbOpener;
+            var back = lbOpener;
             if (back && back.focus) { back.focus({ preventScroll: true }); }
         };
         document.addEventListener('click', function (e) {

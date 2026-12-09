@@ -361,3 +361,12 @@ p { margin: 0; }
   object-fit: contain;
   transform: none;
 }
+
+.pcard__date { font-size: .82rem; line-height: 1.4; color: var(--muted); }
+.game-shots, .proj__body .game-shots.gallery {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(6px, 2vw, 16px); align-items: center;
+}
+.game-shots img, .proj__body .game-shots.gallery img {
+    display: block; width: 100%; height: auto; aspect-ratio: auto; border-radius: 8px;
+}
+.lightbox img { object-fit: contain; max-height: calc(100dvh - 112px); }
