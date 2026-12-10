@@ -370,3 +370,12 @@ p { margin: 0; }
     display: block; width: 100%; height: auto; aspect-ratio: auto; border-radius: 8px;
 }
 .lightbox img { object-fit: contain; max-height: calc(100dvh - 112px); }
+
+.about-pedro {
+    margin-top: clamp(40px, 7vw, 72px); padding: clamp(24px, 4vw, 44px);
+    background: var(--glass-strong); color: var(--glass-ink); border-radius: 20px;
+    scroll-margin-top: 6rem;
+}
+.about-pedro h2 { margin: 0 0 .45em; font-size: clamp(1.7rem, 3.6vw, 2.6rem); }
+.about-pedro p { max-width: 62ch; color: var(--glass-muted); margin-bottom: 1em; }
+.about-pedro a { color: inherit; font-weight: 600; text-underline-offset: .2em; }
