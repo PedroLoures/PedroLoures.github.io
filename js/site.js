@@ -33,9 +33,8 @@
         // centre. Cells are the pieces (glow, ripples, the window that opens, breaking
         // loose); the triangles are facets that catch the light.
         var cells = [];
-        var HALF_W = Math.sqrt(3) / 2;     // half a cell's width, in radii
         function hash(a, b) { var h = Math.sin(a * 127.1 + b * 311.7) * 43758.5453; return h - Math.floor(h); }
-        var HEX = [0, 1, 2, 3, 4, 5].map(function (k) { var a = Math.PI / 180 * (60 * k - 30); return [Math.cos(a), Math.sin(a)]; });
+        var HEX = [0, 1, 2, 3, 4, 5].map(function (k) { var a = Math.PI / 180 * (60 * k); return [Math.cos(a), Math.sin(a)]; });
         var ramp = toRgb((window.PORTFOLIO_THEME || {}).ramp || ['#0b2b33', '#0f5f63', '#0f8f7e', '#7fd6c6', '#f2b880']);
         var fromRamp = null, rampT0 = 0;
         var mouse = { x: 0.5, y: 0.35, tx: 0.5, ty: 0.35, px: -9999, py: -9999 };
@@ -67,18 +66,18 @@
             canvas.height = Math.round(H * dpr);
             ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
             R = Math.max(34, Math.min(58, W / 28));
-            var hw = Math.sqrt(3) * R, vstep = R * 1.5;
+            var columnStep = 1.5 * R, rowStep = Math.sqrt(3) * R;
             var s0 = 7;
             var rnd = function () { s0 = (s0 * 16807) % 2147483647; return s0 / 2147483647; };
             var LIGHT = -2.3;                      // light from the top left
             cells = [];
-            for (var row = -2; row * vstep < H + R * 4; row++) {
-                for (var q = -2; q * hw < W + hw * 3; q++) {
-                    var cx = q * hw + (row & 1 ? hw / 2 : 0), cy = row * vstep;
+            for (var row = -2; row * rowStep < H + R * 4; row++) {
+                for (var column = -2; column * columnStep < W + R * 4; column++) {
+                    var cx = column * columnStep, cy = (row + (column & 1) / 2) * rowStep;
                     // Six equal triangles from the centre, each shaded by how much it faces the light.
                     var facets = [];
                     for (var k = 0; k < 6; k++) {
-                        facets.push(Math.cos(Math.PI / 180 * (60 * k) - LIGHT) * 0.07 + (rnd() - 0.5) * 0.03);
+                        facets.push(Math.cos(Math.PI / 180 * (60 * k + 30) - LIGHT) * 0.07 + (rnd() - 0.5) * 0.03);
                     }
                     cells.push({
                         x: cx, y: cy, row: row, facets: facets,
@@ -170,7 +169,7 @@
                         k = Math.max(0, (ed - 1) / 0.4);
                         // Mirrored left/right: a cell and its mirror twin across the opening share
                         // when they fall and turn the opposite way, so both sides break alike.
-                        var col = Math.round(Math.abs(cell.x - win.x) / (HALF_W * R));
+                        var col = Math.round(Math.abs(cell.x - win.x) / (1.5 * R));
                         var drop = hash(col, cell.row), side = cell.x < win.x ? -1 : 1;
                         spin = (hash(cell.row, col + 7) - 0.5) * 1.1 * side;
                         var f = Math.min(1, Math.max(0, (k - drop * 0.7) / 0.18));
