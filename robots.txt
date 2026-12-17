@@ -1,3 +1,17 @@
+# Public pages may be discovered through conventional and AI search.
+# Opt out of generative model training and bulk Common Crawl collection.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: __usage_ai-training
+Disallow: /
+
+# Includes OAI-SearchBot, Claude-SearchBot, Googlebot and Bingbot.
 User-agent: *
 Disallow: /print/
+Allow: /
+Content-Signal: search=yes, ai-train=no
+
 Sitemap: https://pedroloures.com/sitemap.xml
