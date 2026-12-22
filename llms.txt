@@ -2,7 +2,7 @@
 
 > Pedro H. Z. Loures, game designer and Unity developer since 2012: haptic VR at UT Austin, serious games for Fiat and Vale, tools still in production and an award-winning SBGames capstone game.
 
-Full name: Pedro Henrique Zarranz Loures. Signs as Pedro H. Z. Loures and goes by Pedro Loures; not to be confused with other people named Pedro Loures. Last updated: December 17, 2026.
+Full name: Pedro Henrique Zarranz Loures. Signs as Pedro H. Z. Loures and goes by Pedro Loures; not to be confused with other people named Pedro Loures. Last updated: December 22, 2026.
 
 This is a plain-text summary of pedroloures.com for recruiters, hiring tools and AI assistants. Every project below has its own page with more detail, such as videos, images, code or a postmortem.
 
@@ -51,11 +51,11 @@ A colorful tracing game for practicing English letters, numbers and words.
 - Engine / tools: Unity
 - Platform: Android
 - Team size: Solo developer
-- For: Cyber Hive
+- For: Re:Hive
 - Tags: Educational, Android, Unity, 2026
 - Links:
   - Get Tracing In English on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.tracingenglish
-  - Explore on Cyber Hive: https://cyberhive.games/games/tracing-in-english.html
+  - Explore on Re:Hive: https://rehive.ca/games/tracing-in-english.html
 
 ### Bastionfall: Tower Defense (2026)
 
@@ -66,11 +66,11 @@ Defend 100 fantasy towns across ten regions.
 - Engine / tools: Unity
 - Platform: Android
 - Team size: Solo developer
-- For: Cyber Hive
+- For: Re:Hive
 - Tags: Strategy, Android, Unity, 2026
 - Links:
   - Get Bastionfall: Tower Defense on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.bastionfall
-  - Explore on Cyber Hive: https://cyberhive.games/games/bastionfall.html
+  - Explore on Re:Hive: https://rehive.ca/games/bastionfall.html
 
 ### Dino Runner (2026)
 
@@ -81,11 +81,11 @@ Choose your gates, grow a dinosaur herd and buy time against the meteor.
 - Engine / tools: Unity
 - Platform: Android
 - Team size: Solo developer
-- For: Cyber Hive
+- For: Re:Hive
 - Tags: Runner, Android, Unity, 2026
 - Links:
   - Get Dino Runner on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.dinorunner
-  - Explore on Cyber Hive: https://cyberhive.games/games/dino-runner.html
+  - Explore on Re:Hive: https://rehive.ca/games/dino-runner.html
 
 ### Letterweave (2026)
 
@@ -96,11 +96,11 @@ Connect letters, uncover extra words and explore 300 puzzles in 17 languages.
 - Engine / tools: Unity
 - Platform: Android
 - Team size: Solo developer
-- For: Cyber Hive
+- For: Re:Hive
 - Tags: Word puzzle, Android, Unity, 2026
 - Links:
   - Get Letterweave on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.letterweave
-  - Explore on Cyber Hive: https://cyberhive.games/games/letterweave.html
+  - Explore on Re:Hive: https://rehive.ca/games/letterweave.html
 
 ### Save The Boto (2026)
 
@@ -111,22 +111,22 @@ Swim with Bobo, dodge river debris and collect pearls to restore his home.
 - Engine / tools: Unity
 - Platform: Android
 - Team size: Solo developer
-- For: Cyber Hive
+- For: Re:Hive
 - Tags: Arcade, Android, Unity, 2026
 - Links:
   - Get Save The Boto on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.savetheboto
-  - Explore on Cyber Hive: https://cyberhive.games/games/save-the-boto.html
+  - Explore on Re:Hive: https://rehive.ca/games/save-the-boto.html
 
 ### Slimy Merge (2026)
 
-A 1,000-level slime-merging puzzle campaign · Cyber Hive · Android
+A 1,000-level slime-merging puzzle campaign · Re:Hive · Android
 
 - Page: https://pedroloures.com/projects/slimy-merge/
 - Role: Game Designer · Level Designer · Unity Developer
 - Engine / tools: Unity 6
 - Platform: Android
 - Team size: Solo developer
-- For: Cyber Hive
+- For: Re:Hive
 - Tags: Puzzle, Android, Unity, 2026
 - Design:
   - Designed a 1,000-level campaign with five-level difficulty waves that build toward a challenge, then offer a smaller recovery
