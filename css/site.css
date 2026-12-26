@@ -379,3 +379,11 @@ p { margin: 0; }
 .about-pedro h2 { margin: 0 0 .45em; font-size: clamp(1.7rem, 3.6vw, 2.6rem); }
 .about-pedro p { max-width: 62ch; color: var(--glass-muted); margin-bottom: 1em; }
 .about-pedro a { color: inherit; font-weight: 600; text-underline-offset: .2em; }
+
+.pcard[data-slug="bastionfall"] .pcard__thumb img,
+.pcard[data-slug="dino-runner"] .pcard__thumb img,
+.pcard[data-slug="letterweave"] .pcard__thumb img,
+.pcard[data-slug="save-the-boto"] .pcard__thumb img,
+.pcard[data-slug="slimy-merge"] .pcard__thumb img,
+.pcard[data-slug="tracing-in-english"] .pcard__thumb img { object-fit: contain; transform: none; }
+.proj__body .gallery img { aspect-ratio: auto; object-fit: contain; }
