@@ -387,3 +387,10 @@ p { margin: 0; }
 .pcard[data-slug="slimy-merge"] .pcard__thumb img,
 .pcard[data-slug="tracing-in-english"] .pcard__thumb img { object-fit: contain; transform: none; }
 .proj__body .gallery img { aspect-ratio: auto; object-fit: contain; }
+
+.flyer img[src*="/rehive/feature.jpg"],
+.viewer__bg img[src*="/rehive/feature.jpg"],
+.solo__stage > img[src*="/rehive/feature.jpg"] {
+    object-fit: contain;
+    transform: none;
+}
