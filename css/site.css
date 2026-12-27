@@ -422,3 +422,24 @@ p { margin: 0; }
     }
     .game-shots figure { width: min(100%, 360px); justify-self: center; }
 }
+
+/* Keep the artwork visible at its original aspect ratio, including on hover. */
+.pcard .pcard__thumb, .pcard:hover .pcard__thumb {
+    background: #10252a;
+    clip-path: none;
+}
+.pcard .pcard__thumb img, .pcard:hover .pcard__thumb img,
+.flyer img, .viewer__bg img, .viewer__bg-next, .solo__stage > img {
+    object-fit: contain;
+    transform: none;
+}
+.proj__body .work-shots, .proj__body .work-shots.gallery {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 1.5rem 1rem;
+    margin: 1.5rem 0;
+}
+.work-shots figure:only-child { grid-column: 1 / -1; }
+@media (max-width: 700px) {
+    .proj__body .work-shots, .proj__body .work-shots.gallery { grid-template-columns: 1fr; }
+    .work-shots figure { width: 100%; }
+}
