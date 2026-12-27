@@ -283,6 +283,8 @@ I wrote the desktop half of a three-screen presentation in 2012. Seven years lat
 - Programming:
   - I wrote a sprite system for the original Mac app before Unity had native 2D tools.
   - In 2019 I rebuilt the tablet app for Android and connected it to the PC using UNet.
+- Links:
+  - Watch the 17-second clip by d2R Studios on Vimeo: https://vimeo.com/445223753
 
 ### Blender Expressions Add-on (2019)
 
