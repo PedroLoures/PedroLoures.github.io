@@ -28,7 +28,7 @@
   .chips { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 10px; padding: 0; list-style: none; }
   .chips li { font-size: 7.5pt; border: 1px solid rgba(234,246,243,.4); border-radius: 3px; padding: 1px 6px; }
   h2.section { font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; color: var(--teal-700); margin: 16px 0 8px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
-  article { display: grid; grid-template-columns: 46mm 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); break-inside: avoid; page-break-inside: avoid; }
+  article { display: grid; grid-template-columns: 46mm 1fr; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--line); break-inside: avoid; page-break-inside: avoid; }
   article:last-of-type { border-bottom: 0; }
   .thumb { width: 46mm; align-self: start; }
   .thumb img { width: 100%; height: auto; max-height: 26mm; object-fit: contain; display: block; }
@@ -37,10 +37,10 @@
   .facts { margin: 0 0 5px; font-size: 8pt; color: var(--muted); }
   .facts b { color: var(--ink); font-weight: 600; }
   ul.hl { margin: 0; padding-left: 14px; }
-  ul.hl li { margin-bottom: 2px; }
+  ul.hl li { margin-bottom: 1px; }
   .lead-label { font-size: 7.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #a5622a; margin: 5px 0 1px; }
   .more { font-size: 9pt; color: var(--muted); }
-  footer { margin-top: 14px; font-size: 8pt; color: var(--muted); text-align: center; }
+  footer { break-before: avoid; margin-top: 8px; font-size: 8pt; color: var(--muted); text-align: center; }
 </style>
 </head>
 <body>
