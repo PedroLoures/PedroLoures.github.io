@@ -2,7 +2,7 @@
 
 > Pedro H. Z. Loures, game designer and Unity developer since 2012: haptic VR at UT Austin, serious games for Fiat and Vale, tools still in production and an award-winning SBGames capstone game.
 
-Full name: Pedro Henrique Zarranz Loures. Signs as Pedro H. Z. Loures and goes by Pedro Loures; not to be confused with other people named Pedro Loures. Last updated: December 26, 2026.
+Full name: Pedro Henrique Zarranz Loures. Signs as Pedro H. Z. Loures and goes by Pedro Loures; not to be confused with other people named Pedro Loures. Last updated: December 27, 2026.
 
 This is a plain-text summary of pedroloures.com for recruiters, hiring tools and AI assistants. Every project below has its own page with more detail, such as videos, images, code or a postmortem.
 
@@ -44,82 +44,114 @@ Listed from most to least relevant. "Design" and "Programming" list what Pedro d
 
 ### Tracing In English (2026)
 
-A colorful tracing game for practicing English letters, numbers and words.
+I made a tracing game for children. The hardest part to get right was watching the ink follow a finger.
 
 - Page: https://pedroloures.com/projects/tracing-in-english/
-- Role: Game developer
+- Role: Game Designer · Unity Developer
 - Engine / tools: Unity
 - Platform: Android
 - Team size: Solo developer
 - For: Re:Hive
 - Tags: Educational, Android, Unity, 2026
+- Design:
+  - I used numbered strokes to guide children from individual letters to whole words.
+  - I included an album so children could revisit their finished drawings.
+- Programming:
+  - I separated the live stroke guide from the artwork used to fill a completed letter.
+  - I tested long custom phrases on my phone and fixed a scrolling limit that shorter words never reached.
 - Links:
   - Get Tracing In English on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.tracingenglish
   - Explore on Re:Hive: https://rehive.ca/games/tracing-in-english.html
+  - Read my postmortem: https://rehive.ca/blog/tracing-in-english/
 
 ### Bastionfall: Tower Defense (2026)
 
-Defend 100 fantasy towns across ten regions.
+I built a tower defense game where losing a town can still pay for the next attempt.
 
 - Page: https://pedroloures.com/projects/bastionfall/
-- Role: Game developer
+- Role: Game Designer · Unity Developer
 - Engine / tools: Unity
 - Platform: Android
 - Team size: Solo developer
 - For: Re:Hive
 - Tags: Strategy, Android, Unity, 2026
+- Design:
+  - I laid out the roads in 100 towns to make players weigh a stronger tower against a second line of defence.
+  - I added a reward for beating your best wave before your first win in a town.
+- Programming:
+  - I ran an automated test across 100 towns using one strategy for buying and placing towers.
+  - I changed the reward logic to track the best wave reached before a town’s first clear.
 - Links:
   - Get Bastionfall: Tower Defense on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.bastionfall
   - Explore on Re:Hive: https://rehive.ca/games/bastionfall.html
 
 ### Dino Runner (2026)
 
-Choose your gates, grow a dinosaur herd and buy time against the meteor.
+I put coins on the weaker path to give players a reason to steer a herd of dinosaurs into trouble.
 
 - Page: https://pedroloures.com/projects/dino-runner/
-- Role: Game developer
+- Role: Game Designer · Unity Developer
 - Engine / tools: Unity
 - Platform: Android
 - Team size: Solo developer
 - For: Re:Hive
 - Tags: Runner, Android, Unity, 2026
+- Design:
+  - I designed 67 trails where players trade herd strength for coins they can spend back at camp.
+  - I introduced subtraction on the first trail and saved multiplication and division for later.
+- Programming:
+  - I built a solver to check each trail at its intended upgrade rank.
+  - I checked that neither lane could win on its own and that a winning route still existed.
 - Links:
   - Get Dino Runner on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.dinorunner
   - Explore on Re:Hive: https://rehive.ca/games/dino-runner.html
 
 ### Letterweave (2026)
 
-Connect letters, uncover extra words and explore 300 puzzles in 17 languages.
+I built word puzzles in 17 languages and learned how much a crossword solver can miss about a swipe.
 
 - Page: https://pedroloures.com/projects/letterweave/
-- Role: Game developer
+- Role: Game Designer · Unity Developer
 - Engine / tools: Unity
 - Platform: Android
 - Team size: Solo developer
 - For: Re:Hive
 - Tags: Word puzzle, Android, Unity, 2026
+- Design:
+  - I gave each language its own 300-level campaign so players could switch languages without losing their place.
+  - I kept a place for extra words beyond the required crossword answers.
+- Programming:
+  - I built a spreadsheet importer to flag missing answers and substituted letters in generated crosswords.
+  - I traced missed swipes to the input device and tested gestures in the Unity Editor across all 17 languages.
 - Links:
   - Get Letterweave on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.letterweave
   - Explore on Re:Hive: https://rehive.ca/games/letterweave.html
 
 ### Save The Boto (2026)
 
-Swim with Bobo, dodge river debris and collect pearls to restore his home.
+I turned the pearls Bobo collects on each swim into a way to restore his river.
 
 - Page: https://pedroloures.com/projects/save-the-boto/
-- Role: Game developer
+- Role: Game Designer · Unity Developer
 - Engine / tools: Unity
 - Platform: Android
 - Team size: Solo developer
 - For: Re:Hive
 - Tags: Arcade, Android, Unity, 2026
+- Design:
+  - I split restoration into home and river projects so players could decide where to spend their pearls.
+  - I tied planting at home to a magnet pickup that helps Bobo on later swims.
+- Programming:
+  - I placed pearl trails along Bobo’s dive path at different swimming speeds.
+  - I saved new distance records when banking pearls so a paused swim could keep both.
 - Links:
   - Get Save The Boto on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.savetheboto
   - Explore on Re:Hive: https://rehive.ca/games/save-the-boto.html
+  - Read my postmortem: https://rehive.ca/blog/save-the-boto-every-pearl/
 
 ### Slimy Merge (2026)
 
-A 1,000-level slime-merging puzzle campaign · Re:Hive · Android
+I built 1,000 sliding puzzles around a single rule. Every swipe moves all the slimes together.
 
 - Page: https://pedroloures.com/projects/slimy-merge/
 - Role: Game Designer · Level Designer · Unity Developer
@@ -129,15 +161,15 @@ A 1,000-level slime-merging puzzle campaign · Re:Hive · Android
 - For: Re:Hive
 - Tags: Puzzle, Android, Unity, 2026
 - Design:
-  - Designed a 1,000-level campaign with five-level difficulty waves that build toward a challenge, then offer a smaller recovery
-  - Used board size, walls, slime types and setup moves to vary puzzle difficulty while keeping the same swipe controls
-  - Adapted the presentation around rounded slimes, merge feedback, a green theme and star celebrations
+  - I grouped puzzles in sets of five, with a tougher finish and a gentler start to the next set.
+  - I varied walls, colours and setup moves to change how easy it was to spot a solution.
 - Programming:
-  - Built puzzle-generation, solution-checking and duplicate-detection tools to support campaign selection
-  - Customized the UI, local progress and settings, and prepared Android builds and release materials
-  - Integrated optional progression analytics to help review difficulty while keeping privacy choices separate
+  - I built tools to solve candidate boards and catch duplicates hidden by rotations, reflections or colour swaps.
+  - I queued one swipe during movement and replayed solutions to all 1,000 levels in automated Unity Editor tests.
 - Links:
   - Get Slimy Merge on Google Play: https://play.google.com/store/apps/details?id=com.cyberhive.slimymerge
+  - Explore on Re:Hive: https://rehive.ca/games/slimy-merge.html
+  - Read my postmortem: https://rehive.ca/blog/slimy-merge-1000-puzzles/
 
 ### Anchored Memories (2026)
 

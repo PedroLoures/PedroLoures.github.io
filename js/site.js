@@ -351,7 +351,8 @@
                 return !(n.nodeType === 3 && !n.textContent.trim());
             });
             var onlyImages = nodes.length && nodes.every(function (n) {
-                return n.nodeName === 'IMG' || (n.nodeName === 'A' && n.querySelector('img') && !n.getAttribute('href'));
+                return (p.classList.contains('game-shots') && n.nodeName === 'FIGURE' && n.querySelector('img')) ||
+                    n.nodeName === 'IMG' || (n.nodeName === 'A' && n.querySelector('img') && !n.getAttribute('href'));
             });
             if (!onlyImages) { return; }
             p.classList.add('gallery');

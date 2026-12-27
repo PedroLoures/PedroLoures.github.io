@@ -394,3 +394,31 @@ p { margin: 0; }
     object-fit: contain;
     transform: none;
 }
+
+/* Re:Hive project pages and the shared project viewer. */
+.proj__body .game-films {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+.proj__body .game-films video {
+    display: block;
+    width: 100%;
+    max-height: 60vh;
+    object-fit: contain;
+    background: #101c13;
+    border-radius: 10px;
+}
+.proj__body .game-shots, .proj__body .game-shots.gallery {
+    align-items: start;
+}
+.game-shots figure { min-width: 0; margin: 0; }
+.game-shots figcaption { margin-top: .65rem; font-size: .92rem; line-height: 1.5; }
+@media (max-width: 700px) {
+    .proj__body .game-films, .proj__body .game-shots, .proj__body .game-shots.gallery {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.5rem;
+    }
+    .game-shots figure { width: min(100%, 360px); justify-self: center; }
+}
