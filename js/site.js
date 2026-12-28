@@ -14,6 +14,24 @@
 (function () {
     'use strict';
 
+    // A video selects its source on load. Re-evaluate idle players on layout
+    // changes without interrupting playback or losing a paused position.
+    function syncGameVideos() {
+      document.querySelectorAll('video source[media][data-poster]').forEach(source => {
+        const video = source.parentElement;
+        if (!video.paused || (video.currentTime && !video.ended)) return;
+        if (!video.dataset.originalPoster) video.dataset.originalPoster = video.poster;
+        const wide = videoLayout.matches;
+        const poster = wide ? source.dataset.poster : video.dataset.originalPoster;
+        if (video.getAttribute('poster') !== poster) video.poster = poster;
+        const selected = wide ? source : source.nextElementSibling;
+        if (video.currentSrc && video.currentSrc !== selected.src) video.load();
+      });
+    }
+    const videoLayout = window.matchMedia('(min-width: 701px) and (hover: hover), (min-width: 1024px)');
+    syncGameVideos();
+    if (videoLayout.addEventListener) videoLayout.addEventListener('change', syncGameVideos);
+
     var REDUCED = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var FINE_POINTER = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
     var $ = function (sel, root) { return (root || document).querySelector(sel); };
@@ -424,6 +442,7 @@
             var tpl = templateFor(slug);
             content.innerHTML = '';
             content.appendChild(tpl.content.cloneNode(true));
+            syncGameVideos();
             if (!keepBg) { bgImg.src = tpl.getAttribute('data-image'); }
             var title = $('.proj__title', content);
             if (title) { title.id = 'viewer-title'; }
