@@ -443,3 +443,14 @@ p { margin: 0; }
     .proj__body .work-shots, .proj__body .work-shots.gallery { grid-template-columns: 1fr; }
     .work-shots figure { width: 100%; }
 }
+
+a.watch-youtube {
+    display: inline-flex;
+    align-items: center;
+    gap: .4em;
+    min-height: 44px;
+    font-size: .95rem;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
